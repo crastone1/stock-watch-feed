@@ -1,0 +1,370 @@
+{
+  "id": "2026-12-22",
+  "tradeDate": "2026-12-22",
+  "targetDate": "2026-12-23",
+  "headline": "AI硬件重挫拖累科创/创业板跌超3%，4402家下跌、全A成交1.44万亿；沪深300ETF尾盘放量护盘，资金切向汽配压铸/稀土与消费防御",
+  "positionAdvice": "总仓位压降至3~4成以内，优先防守与低位抗跌轮动，等待AI硬件放量杀跌止血及跌停家数收敛后再考虑右侧回补",
+  "source": "remote",
+  "marginalChanges": [
+    "美国AI芯片限制法案+GPT-Ada降本担忧+光模块砍单传闻引发AI硬件踩踏：通信设备-6.86%、光模块(CPO)-6.85%（成交1018亿、超大单与大单合计净流出99亿）、半导体-3.99%",
+    "盘后卖方与产业链已澄清光模块“砍单”传闻（头部2027年EPS未下修），明日早盘将检验CPO权重（中际旭创/新易盛/天孚通信）能否止跌修复",
+    "避险与护盘资金同步发力：沪深300ETF华泰柏瑞成交195.6亿（较前日增超3.2倍）尾盘守住上证3600点；一体化压铸（+2.60%）、稀土（+1.79%）、酒类（+1.92%）逆势走强"
+  ],
+  "buyFocus": [
+    "一体化压铸 / 汽配与具身智能映射：连续2日主力净流入（今日超大单+大单净流入5.13亿），盯20CM先锋铭利达与主板广东鸿图晋级反馈，中军看爱柯迪/嵘泰股份趋势低吸",
+    "稀土永磁：今日成交骤增至100.18亿（较前日翻倍以上），超大单净流入10.08亿，优先关注北方稀土与中稀有色回调5日线承接，不追情绪高开",
+    "防御消费（酒类/食品）：仅作为科技未止跌时的防御仓位对冲，关注泸州老窖、迎驾贡酒趋势稳健度，避免追高小盘纯情绪连板"
+  ],
+  "avoidFocus": [
+    "高位放量跌停的负反馈标的：国光电器（30.3亿、换手38.3%跌停）、浙大网新（27.3亿、换手30.4%跌停）及放量破位的科技高位票",
+    "未见缩量止跌前的光模块/光芯片左侧硬接，需等明日早盘消化恐慌盘并确认承接"
+  ],
+  "riskLines": {
+    "minMarketAmountYi": 14000,
+    "maxTechCrowdPct": 50,
+    "maxDtCount": 20
+  },
+  "checklist": [
+    {
+      "id": "c1",
+      "label": "早盘观察中际旭创、新易盛、天孚通信在澄清“砍单”传闻后能否低开高走止血，决定科创/创业板是否企稳",
+      "checked": false
+    },
+    {
+      "id": "c2",
+      "label": "检查全市场跌停家数能否从29家收敛至15家以内，以及国光电器、浙大网新是否继续核按钮",
+      "checked": false
+    },
+    {
+      "id": "c3",
+      "label": "跟踪铭利达（20CM）与广东鸿图溢价情况，确认一体化压铸/汽配机器人能否扛住次日分歧走成新主线",
+      "checked": false
+    },
+    {
+      "id": "c4",
+      "label": "观察两市成交额能否守住1.4万亿且上证守住3600点关口，防止护盘撤退引发二次回踩",
+      "checked": false
+    }
+  ],
+  "themes": [
+    {
+      "id": "theme-integrated-diecasting",
+      "name": "一体化压铸 / 汽配与机器人映射",
+      "stage": "main",
+      "logic": "汽车零部件资金逆势回流，叠加工业/人形机器人轻量化与精密传动催化，成为弱市中少有的放量逆势方向（今日成交87.26亿创近20日新高）",
+      "strategy": "当前最强抗跌进攻方向；以铭利达（20CM）和广东鸿图做情绪标尺，优先跟踪爱柯迪、嵘泰股份等趋势中军分歧低吸，不盲目追高杂毛",
+      "stocks": [
+        {
+          "secid": "0.301268",
+          "code": "301268",
+          "name": "铭利达",
+          "role": "pioneer_20cm",
+          "tag": "20CM涨停·2连涨",
+          "note": "09:33早盘快速封20CM涨停，换手仅2.86%，兼具一体化压铸与新能源/算力结构件弹性",
+          "recognizability": "high",
+          "leadership": "high",
+          "industryMapping": "strong",
+          "watchPoint": "次日高开换手承接及能否带动板块继续扩散",
+          "invalidationSignal": "次日大幅低开或冲高回落收长上影且跌破分时均线"
+        },
+        {
+          "secid": "0.002101",
+          "code": "002101",
+          "name": "广东鸿图",
+          "role": "high_board",
+          "tag": "主板涨停·国企压铸",
+          "note": "09:41封板，换手仅1.14%筹码锁定极佳，一体化压铸核心老龙头辨识度高",
+          "recognizability": "high",
+          "leadership": "high",
+          "industryMapping": "strong",
+          "watchPoint": "明日放量换手晋级确认",
+          "invalidationSignal": "开盘无溢价直接被砸绿盘"
+        },
+        {
+          "secid": "1.600933",
+          "code": "600933",
+          "name": "爱柯迪",
+          "role": "core_mid",
+          "tag": "+6.44%·趋势中军",
+          "note": "汽车铝合金精密压铸龙头，今日大涨6.44%引领机构趋势方向",
+          "recognizability": "mid",
+          "leadership": "mid",
+          "industryMapping": "strong",
+          "watchPoint": "回踩5日线缩量企稳后的趋势延续性",
+          "invalidationSignal": "放量反包吞没今日中阳线"
+        },
+        {
+          "secid": "1.605133",
+          "code": "605133",
+          "name": "嵘泰股份",
+          "role": "core_mid",
+          "tag": "+5.51%·机器人+压铸",
+          "note": "兼具新能源压铸与机器人精密件逻辑，趋势弹性突出",
+          "recognizability": "mid",
+          "leadership": "mid",
+          "industryMapping": "strong",
+          "watchPoint": "观察资金净流入是否转正配合突破",
+          "invalidationSignal": "高位放量滞涨跌破短期均线"
+        },
+        {
+          "secid": "0.003021",
+          "code": "003021",
+          "name": "兆威机电",
+          "role": "follow",
+          "tag": "+4.64%·具身智能映射",
+          "note": "微型驱动系统受益GPT-Ada提升机器人灵巧手与操作能力，跟随走强",
+          "recognizability": "mid",
+          "leadership": "low",
+          "industryMapping": "strong",
+          "watchPoint": "观察能否独立走趋势并带动机器人分支回流",
+          "invalidationSignal": "缩量阴跌回吐今日涨幅"
+        },
+        {
+          "secid": "0.001696",
+          "code": "001696",
+          "name": "宗申动力",
+          "role": "laggard",
+          "tag": "-2.02%·权重掉队",
+          "note": "板块走强时逆势收跌，说明资金聚焦纯汽配/压铸而非泛机械概念",
+          "recognizability": "low",
+          "leadership": "low",
+          "industryMapping": "weak",
+          "watchPoint": "暂不作为进攻标的，仅观察板块分化程度",
+          "invalidationSignal": "持续弱于板块指数"
+        }
+      ],
+      "cycleStage": "launch",
+      "sustainability": "fairly_strong",
+      "sustainabilityReason": "板块5日+6.29%、20日+12.94%，连续2日主力净流入（今日超大单+大单净流入5.13亿），叠加GPT-Ada具身智能催化精密传动与结构件需求",
+      "evolutionHint": "若明日铭利达与广东鸿图给出强溢价且板块成交维持80亿以上，则有望由启动期转入强化期；若前排大幅低开闷杀，则降级为一日防御轮动",
+      "risks": [
+        "弱势环境下次日接力意愿偏低，连板溢价易受大盘拖累",
+        "拓普集团、宗申动力等部分权重滞涨/回落，内部仍有分化"
+      ]
+    },
+    {
+      "id": "theme-rare-earth",
+      "name": "稀土永磁 / 资源反制",
+      "stage": "new_branch",
+      "logic": "11月稀土永磁出口环比+6.8%（累计同比+16.3%）+北方稀土3.33亿整合下游磁材+美国芯片限制法案触发资源自主可控与反制预期",
+      "strategy": "放量突破+大资金回补特征明确，但弱市中切忌一致性高开追涨，优先看北方稀土与中稀有色盘中分歧低吸",
+      "stocks": [
+        {
+          "secid": "0.000795",
+          "code": "000795",
+          "name": "英洛华",
+          "role": "high_board",
+          "tag": "涨停·4连涨",
+          "note": "10:13封板、成交7.74亿、换手7.67%，兼具稀土永磁与电机驱动，情绪先锋辨识度最高",
+          "recognizability": "high",
+          "leadership": "high",
+          "industryMapping": "strong",
+          "watchPoint": "明日能否放量换手晋级并带动磁材分支",
+          "invalidationSignal": "早盘快速核按钮跌破涨停板启动位"
+        },
+        {
+          "secid": "1.600111",
+          "code": "600111",
+          "name": "北方稀土",
+          "role": "core_mid",
+          "tag": "+4.89%·容量总中军",
+          "note": "领涨稀土权重，拟3.33亿整合金蒙汇磁与奉兴新材料延链补链，板块定海神针",
+          "recognizability": "high",
+          "leadership": "high",
+          "industryMapping": "strong",
+          "watchPoint": "明日分歧回踩34元附近承接与持续放量情况",
+          "invalidationSignal": "次日放量长阴直接反包今日中阳"
+        },
+        {
+          "secid": "1.600259",
+          "code": "600259",
+          "name": "中稀有色",
+          "role": "core_mid",
+          "tag": "+4.11%·弹性中军",
+          "note": "中重稀土代表，弹性高于大权重，紧跟北方稀土走强",
+          "recognizability": "mid",
+          "leadership": "mid",
+          "industryMapping": "strong",
+          "watchPoint": "关注能否继续保持与北方稀土的同步强势",
+          "invalidationSignal": "跌破今日起涨点且无资金承接"
+        },
+        {
+          "secid": "1.600392",
+          "code": "600392",
+          "name": "盛和资源",
+          "role": "follow",
+          "tag": "+1.73%·常规跟随",
+          "note": "海外稀土资源布局，弹性弱于北方稀土与中稀有色",
+          "recognizability": "mid",
+          "leadership": "low",
+          "industryMapping": "strong",
+          "watchPoint": "观察补涨弹性，不作为首选核心",
+          "invalidationSignal": "板块分歧时率先转跌"
+        },
+        {
+          "secid": "1.600549",
+          "code": "600549",
+          "name": "厦门钨业",
+          "role": "laggard",
+          "tag": "+0.09%·横盘掉队",
+          "note": "板块放量大涨但涨幅垫底，资金偏好度低于纯稀土标的",
+          "recognizability": "low",
+          "leadership": "low",
+          "industryMapping": "mid",
+          "watchPoint": "暂作观察，不宜误判为领涨标的",
+          "invalidationSignal": "继续落后板块指数超过2个百分点"
+        }
+      ],
+      "cycleStage": "launch",
+      "sustainability": "fairly_strong",
+      "sustainabilityReason": "今日板块全线收红（7涨0跌），成交额由42.7亿骤增至100.18亿，超大单净流入10.08亿，且处于近一年PE/PB 9%低分位",
+      "evolutionHint": "若明日成交能维持70亿以上且北方稀土守住半数以上涨幅，有望承接科技流出资金走波段；若迅速缩回50亿以内则回落震荡",
+      "risks": [
+        "稀土历来易受消息面脉冲影响，次日高开低走概率较高",
+        "若明日科技硬件大幅反弹，避险/反制资金可能快速回流科技"
+      ]
+    },
+    {
+      "id": "theme-consumer-defense",
+      "name": "酒类与防御消费（避险轮动）",
+      "stage": "rotation",
+      "logic": "科技重挫+沪深300ETF尾盘放量护盘，机构资金回流白酒与食品饮料避险，叠加小盘食品（安记食品/来伊份/日辰股份）情绪抱团",
+      "strategy": "定位为防御跷跷板而非主升主线；大盘若继续弱势可低吸趋势权重对冲，一旦科技止跌反抽则不宜恋战",
+      "stocks": [
+        {
+          "secid": "0.000568",
+          "code": "000568",
+          "name": "泸州老窖",
+          "role": "core_mid",
+          "tag": "+4.41%·白酒领涨中军",
+          "note": "一线白酒中弹性最强，带动酒类板块午后持续走高",
+          "recognizability": "high",
+          "leadership": "high",
+          "industryMapping": "strong",
+          "watchPoint": "能否放量站稳90元上方引领机构防御风格",
+          "invalidationSignal": "明日科技反抽时大幅低开回吐"
+        },
+        {
+          "secid": "1.600519",
+          "code": "600519",
+          "name": "贵州茅台",
+          "role": "core_mid",
+          "tag": "+1.94%·指数定盘星",
+          "note": "收于1530元，配合沪深300ETF尾盘放量稳住大盘3600点",
+          "recognizability": "high",
+          "leadership": "mid",
+          "industryMapping": "strong",
+          "watchPoint": "观察护盘延续性与北向/机构承接",
+          "invalidationSignal": "跌破1500元关口"
+        },
+        {
+          "secid": "1.603696",
+          "code": "603696",
+          "name": "安记食品",
+          "role": "high_board",
+          "tag": "涨停·4连涨",
+          "note": "调味品小盘情绪标，换手15.3%、成交4.8亿，代表避险小消费活跃度",
+          "recognizability": "mid",
+          "leadership": "mid",
+          "industryMapping": "mid",
+          "watchPoint": "观察食品分支连板接力能否延续",
+          "invalidationSignal": "高换手断板大面"
+        },
+        {
+          "secid": "1.603198",
+          "code": "603198",
+          "name": "迎驾贡酒",
+          "role": "follow",
+          "tag": "+3.87%·区域酒跟随",
+          "note": "徽酒弹性标的，跟随泸州老窖走强",
+          "recognizability": "mid",
+          "leadership": "low",
+          "industryMapping": "strong",
+          "watchPoint": "仅做板块联动观察",
+          "invalidationSignal": "放量滞涨跌破5日线"
+        }
+      ],
+      "cycleStage": "diffuse",
+      "sustainability": "normal",
+      "sustainabilityReason": "酒类指数+1.92%、成交178亿（超大单净流入10.03亿），但近一年PE分位偏高且主要受益于科技大跌带来的跷跷板避险效应",
+      "evolutionHint": "与科技硬件呈明显负相关跷跷板；若明日CPO反抽，防御消费大概率冲高回落",
+      "risks": [
+        "缺乏强产业新催化，持续性依赖科技板块是否继续走弱",
+        "小盘食品涨停多为情绪避险，退潮时流动性较差"
+      ]
+    },
+    {
+      "id": "theme-cpo-risk-anchors",
+      "name": "光模块(CPO) & 科技高位风控锚",
+      "stage": "avoid",
+      "logic": "美国芯片限制法案+GPT-Ada降本担忧+盘中砍单传闻共振杀跌；虽盘后已澄清2027年EPS未下修，但巨量套牢盘仍需时间消化",
+      "strategy": "只做全市场止跌温度计，严禁开盘盲目左侧接飞刀；待明日早盘确认放量长下影或缩量企稳后再评估反抽机会",
+      "stocks": [
+        {
+          "secid": "0.300308",
+          "code": "300308",
+          "name": "中际旭创",
+          "role": "risk_anchor",
+          "tag": "-9.91%·CPO总锚",
+          "note": "光模块绝对核心权重，今日大跌近10%，决定明日整个AI硬件情绪能否止血",
+          "recognizability": "high",
+          "leadership": "high",
+          "industryMapping": "strong",
+          "watchPoint": "明日400元整数关口争夺与早盘30分钟承接力度",
+          "invalidationSignal": "有效跌破390元且继续放量单边下行"
+        },
+        {
+          "secid": "0.300502",
+          "code": "300502",
+          "name": "新易盛",
+          "role": "risk_anchor",
+          "tag": "-11.06%·弹性风控锚",
+          "note": "CPO高弹性龙头重挫超11%，是观察筹码出清速度的关键风向标",
+          "recognizability": "high",
+          "leadership": "high",
+          "industryMapping": "strong",
+          "watchPoint": "观察明日能否借澄清传闻率先翻红修复",
+          "invalidationSignal": "继续放量杀跌无任何反抽"
+        },
+        {
+          "secid": "0.300394",
+          "code": "300394",
+          "name": "天孚通信",
+          "role": "risk_anchor",
+          "tag": "-10.15%·光器件锚",
+          "note": "光器件核心标的同步跌超10%，确认板块系统性杀跌",
+          "recognizability": "high",
+          "leadership": "mid",
+          "industryMapping": "strong",
+          "watchPoint": "关注缩量企稳信号",
+          "invalidationSignal": "跌破前期平台支撑"
+        },
+        {
+          "secid": "0.002045",
+          "code": "002045",
+          "name": "国光电器",
+          "role": "risk_anchor",
+          "tag": "跌停·30.3亿天量",
+          "note": "换手38.26%天量跌停，高位消费电子/AI硬件负反馈代表",
+          "recognizability": "high",
+          "leadership": "mid",
+          "industryMapping": "weak",
+          "watchPoint": "明日是否开板释放流动性、负反馈能否收敛",
+          "invalidationSignal": "继续一字跌停引发高位股连锁核按钮"
+        }
+      ],
+      "cycleStage": "ebb",
+      "sustainability": "weak",
+      "sustainabilityReason": "光模块指数-6.85%、40跌1涨、单日成交放量至1018亿且超大单+大单净流出99亿，短期筹码受损严重",
+      "evolutionHint": "若明日借澄清利好快速修复收复今日半数阴线，则市场情绪有望脱离冰点；若继续放量破位，则全市场需继续严控仓位",
+      "risks": [
+        "单日千亿放量暴跌形成沉重套牢盘，反抽易遭解套盘砸盘",
+        "高位跌停股（国光电器/浙大网新）若继续一字跌停将拖累科技整体情绪"
+      ]
+    }
+  ],
+  "updatedAt": 1797953877554,
+  "marketEnv": "弱势分化 · 控仓防守为主，严禁盲目抄底放量杀跌的高位科技",
+  "emotionCycle": "退潮/冰点试探期 · 4402家下跌、29家跌停，昨日涨停指数-0.06%溢价归零，万得情绪2.9分偏冷",
+  "oneLineConclusion": "主线不清、科技硬件恐慌杀跌，明日重点盯光模块CPO能否借澄清传闻止跌企稳，进攻只看一体化压铸/稀土前排活口分歧承接"
+}

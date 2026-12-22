@@ -1,0 +1,85 @@
+{
+  "id": "2026-12-03",
+  "tradeDate": "2026-12-03",
+  "targetDate": "2026-12-04",
+  "headline": "三连缩量至1.64万亿，科技「硬切软」+化工特气爆发；跌停增至16家，控仓聚焦主线分歧低吸",
+  "positionAdvice": "仓位从6~7成适度下调至5~6成，保留机动现金防量能跌破1.5万亿，严禁追高与抄底退潮股",
+  "source": "remote",
+  "marginalChanges": [
+    "科技内部明确「硬切软」：半导体净流出41.8亿领跌，软件服务净流入86.9亿（华为信创+网安量子）接棒主线",
+    "两市成交三连缩至1.63万亿（全A 1.64万亿），跌停升至16家，高位负反馈扩散"
+  ],
+  "buyFocus": [
+    "华为信创 / 软件服务：盯常山北明稳住高度，分歧低吸神州数码、光迅科技等净流入容量中军",
+    "AI 安全 / 量子科技：聚焦山石网科、科大国创前排活口分歧换手承接"
+  ],
+  "avoidFocus": [
+    "已现批量跌停的退潮高位股：人形机器人（光洋股份/襄阳轴承）及高换手断板股"
+  ],
+  "riskLines": {
+    "minMarketAmountYi": 15000,
+    "maxTechCrowdPct": 50,
+    "maxDtCount": 15
+  },
+  "checklist": [
+    {
+      "id": "c1",
+      "label": "早盘半小时量能推算全天能否守住 1.5 万亿底线",
+      "checked": false
+    },
+    {
+      "id": "c2",
+      "label": "盯紧常山北明承接与拓维信息能否修复，防止华为软件主线核按钮",
+      "checked": false
+    }
+  ],
+  "themes": [
+    {
+      "id": "theme-huawei-software",
+      "name": "华为信创 / 软件服务",
+      "stage": "main",
+      "logic": "科技资金由高位硬件向国产软件/华为链系统性切换",
+      "strategy": "以常山北明为情绪总锚，优先分歧低吸神州数码、光迅科技等容量中军",
+      "stocks": [
+        {
+          "secid": "0.000158",
+          "code": "000158",
+          "name": "常山北明",
+          "role": "high_board",
+          "tag": "6连板·总龙头",
+          "note": "64.4亿强封净流入20.6亿，全市场情绪总锚，盯承接不追高",
+          "recognizability": "high",
+          "leadership": "high",
+          "industryMapping": "strong",
+          "watchPoint": "次日高开承接及分歧回封速度",
+          "invalidationSignal": "大幅低开跌破5日线且放量砸盘无回流"
+        },
+        {
+          "secid": "0.000034",
+          "code": "000034",
+          "name": "神州数码",
+          "role": "core_mid",
+          "tag": "+8.25%·新中军",
+          "note": "65.2亿净流入27.8亿，华为软件线新晋容量中军，分歧低吸",
+          "recognizability": "high",
+          "leadership": "mid",
+          "industryMapping": "strong",
+          "watchPoint": "回踩均线缩量企稳后二次放量",
+          "invalidationSignal": "放量长阴反包当日阳线实体"
+        }
+      ],
+      "cycleStage": "strengthen",
+      "sustainability": "strong",
+      "sustainabilityReason": "软件服务净流入86.9亿居全市场第一，游资与机构形成合力",
+      "evolutionHint": "若常山北明高开强承接且中军放量走强则延续主升；若总锚核按钮且板块跌停扩散则进入退潮",
+      "risks": [
+        "两市缩量至1.5万亿以下会压制百亿中军弹性",
+        "后排杂毛追高易吃面"
+      ]
+    }
+  ],
+  "updatedAt": 1797952895432,
+  "marketEnv": "震荡分化 · 控制仓位精选参与",
+  "emotionCycle": "高位震荡转分歧 · 跌停增至16家但核心总锚强封",
+  "oneLineConclusion": "弃高就低跟随科技硬切软，仅围绕常山北明与神州数码等主线核心做分歧承接"
+}
