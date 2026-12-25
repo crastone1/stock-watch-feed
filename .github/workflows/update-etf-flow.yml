@@ -2,9 +2,11 @@ name: Auto Update ETF Weekly Flow
 
 on:
   schedule:
-    # 每周五北京时间 17:30（UTC 09:30）与下周一北京时间 09:10（UTC 01:10）双保险自动更新
-    - cron: '30 9 * * 5'
-    - cron: '10 1 * * 1'
+    # 错峰三时段（避开 GitHub 整点/半点高峰队列）：
+    # 周五 18:17 / 周六 10:17 / 周一 09:23（均为北京时间，对应 UTC 10:17 / 02:17 / 01:23）
+    - cron: '17 10 * * 5'
+    - cron: '17 2 * * 6'
+    - cron: '23 1 * * 1'
   workflow_dispatch:
 
 permissions:
