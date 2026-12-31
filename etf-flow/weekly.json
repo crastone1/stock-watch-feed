@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": 1798652471033,
-  "latestDate": "2026-12-30",
+  "updatedAt": 1798704228881,
+  "latestDate": "2026-12-31",
   "sourceNote": "2025-12-31~2026-12-23历史由Wind校准，后续每周由腾讯行情免费接口(qt.gtimg.cn)增量更新",
   "weeks": [
     {
@@ -1178,26 +1178,26 @@
       }
     },
     {
-      "date": "2026-12-30",
-      "totalAum": 14040.1,
-      "netFlow": 243.8,
+      "date": "2026-12-31",
+      "totalAum": 14067.4,
+      "netFlow": 271.2,
       "grpAum": {
-        "沪深300": 6173.3,
+        "沪深300": 6178.3,
         "上证50": 808.6,
-        "中证500": 1306,
-        "中证1000": 1096.4,
-        "创业板": 1840.4,
+        "中证500": 1303,
+        "中证1000": 1110.1,
+        "创业板": 1851.6,
         "科创50": 2537.7,
-        "其他": 277.7
+        "其他": 278.1
       },
       "grpFlow": {
-        "沪深300": 16.9,
+        "沪深300": 21.8,
         "上证50": 13.7,
-        "中证500": 69.1,
-        "中证1000": 25.8,
-        "创业板": 106.6,
+        "中证500": 66.1,
+        "中证1000": 39.6,
+        "创业板": 117.8,
         "科创50": 13.9,
-        "其他": -2.2
+        "其他": -1.7
       }
     }
   ],
@@ -1258,13 +1258,13 @@
       "name": "沪深300ETF嘉实",
       "group": "沪深300",
       "ownerTag": "投资+资管",
-      "shares": 21314916676,
+      "shares": 21434616676,
       "nav": 4.153,
-      "aum": 885.21,
+      "aum": 890.18,
       "prevShares": 21285216676,
       "prevNav": 4.154,
-      "weekFlow": 1.23,
-      "weekShareChange": 0.3
+      "weekFlow": 6.21,
+      "weekShareChange": 1.49
     },
     {
       "code": "510050",
@@ -1338,13 +1338,13 @@
       "name": "中证500ETF嘉实",
       "group": "中证500",
       "ownerTag": "投资",
-      "shares": 9887676765,
+      "shares": 9770676765,
       "nav": 2.5458,
-      "aum": 251.72,
+      "aum": 248.74,
       "prevShares": 7284676765,
       "prevNav": 2.5808,
-      "weekFlow": 66.72,
-      "weekShareChange": 26.03
+      "weekFlow": 63.72,
+      "weekShareChange": 24.86
     },
     {
       "code": "512100",
@@ -1370,13 +1370,13 @@
       "name": "中证1000ETF华夏",
       "group": "中证1000",
       "ownerTag": "投资+资管",
-      "shares": 4494425606,
+      "shares": 4788425606,
       "nav": 2.4622,
-      "aum": 110.66,
+      "aum": 117.9,
       "prevShares": 4182425606,
       "prevNav": 2.4831,
-      "weekFlow": 7.71,
-      "weekShareChange": 3.12
+      "weekFlow": 14.98,
+      "weekShareChange": 6.06
     },
     {
       "code": "560010",
@@ -1402,13 +1402,13 @@
       "name": "中证1000ETF富国",
       "group": "中证1000",
       "ownerTag": "投资+资管",
-      "shares": 1395252663,
+      "shares": 1657252663,
       "nav": 2.4702,
-      "aum": 34.47,
+      "aum": 40.94,
       "prevShares": 1229252663,
       "prevNav": 2.4913,
-      "weekFlow": 4.12,
-      "weekShareChange": 1.66
+      "weekFlow": 10.62,
+      "weekShareChange": 4.28
     },
     {
       "code": "159915",
@@ -1418,13 +1418,13 @@
       "name": "创业板ETF易方达",
       "group": "创业板",
       "ownerTag": "投资+资管",
-      "shares": 68275454936,
+      "shares": 68686454936,
       "nav": 2.2108,
-      "aum": 1509.43,
+      "aum": 1518.52,
       "prevShares": 63687454936,
       "prevNav": 2.2048,
-      "weekFlow": 101.29,
-      "weekShareChange": 45.88
+      "weekFlow": 110.37,
+      "weekShareChange": 49.99
     },
     {
       "code": "159952",
@@ -1434,13 +1434,13 @@
       "name": "创业板ETF广发",
       "group": "创业板",
       "ownerTag": "投资",
-      "shares": 18097684929,
+      "shares": 18223484929,
       "nav": 1.3423,
-      "aum": 242.93,
+      "aum": 244.61,
       "prevShares": 18027984929,
       "prevNav": 1.3387,
-      "weekFlow": 0.93,
-      "weekShareChange": 0.7
+      "weekFlow": 2.62,
+      "weekShareChange": 1.96
     },
     {
       "code": "159977",
@@ -1450,13 +1450,13 @@
       "name": "创业板ETF天弘",
       "group": "创业板",
       "ownerTag": "投资",
-      "shares": 7677872820,
+      "shares": 7715872820,
       "nav": 1.147,
-      "aum": 88.07,
+      "aum": 88.5,
       "prevShares": 7297872820,
       "prevNav": 1.1439,
-      "weekFlow": 4.35,
-      "weekShareChange": 3.8
+      "weekFlow": 4.79,
+      "weekShareChange": 4.18
     },
     {
       "code": "588080",
@@ -1546,13 +1546,13 @@
       "name": "深证100ETF易方达",
       "group": "其他",
       "ownerTag": "投资+资管",
-      "shares": 1231234930,
+      "shares": 1247334930,
       "nav": 2.6264,
-      "aum": 32.34,
+      "aum": 32.76,
       "prevShares": 1214434930,
       "prevNav": 2.6092,
-      "weekFlow": 0.44,
-      "weekShareChange": 0.17
+      "weekFlow": 0.86,
+      "weekShareChange": 0.33
     },
     {
       "code": "515800",
